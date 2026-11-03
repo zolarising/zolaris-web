@@ -60,6 +60,13 @@
     </style>
     <script type="module" src="/src/main.js"></script>
     <link rel="stylesheet" href="/src/style.css">
+<!-- Meta Pixel Zolaris (3-nov-2026): PageView + Contact/Lead al tocar WhatsApp -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1238711627642958');fbq('track','PageView');
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href*="wa.me"]');if(a){fbq('track','Contact');fbq('track','Lead',{content_name:location.pathname});}},true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1238711627642958&ev=PageView&noscript=1"/></noscript>
 </head>
 <body class="antialiased overflow-x-hidden selection:bg-zolaris-orange selection:text-white">
 
@@ -455,7 +462,7 @@
         </div>
     </footer>
 
-    <a href="https://wa.me/573205293939?text=Hola%20Zolaris,%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20informaci%C3%B3n%20sobre%20paneles%20solares" 
+    <a href="https://wa.me/573163150330?text=Hola%20Zolaris,%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20informaci%C3%B3n%20sobre%20paneles%20solares" 
         target="_blank" 
         class="fixed bottom-6 right-6 z-50 bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 hover:-translate-y-2 transition-all duration-300 hover:shadow-[0_0_20px_rgba(37,211,102,0.6)] group"
         aria-label="Contactar por WhatsApp">
