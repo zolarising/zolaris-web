@@ -24,3 +24,5 @@ dist-ssr
 *.sw?
 
 public/assets/video_institucional/
+.vercel
+.env*
