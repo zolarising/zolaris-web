@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard-web3.html
+Disallow: /zolaris-token.html
+
+Sitemap: https://zolaris.com.co/sitemap.xml

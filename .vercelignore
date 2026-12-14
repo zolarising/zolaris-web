@@ -1,0 +1,9 @@
+.env
+.env.*
+artifacts
+cache
+contracts
+hardhat.config.cjs
+scripts
+node_modules
+dist
