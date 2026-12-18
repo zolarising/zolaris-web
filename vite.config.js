@@ -38,6 +38,7 @@ export default defineConfig({
         lp8: resolve(__dirname, 'politica-de-privacidad.html'),
         lp9: resolve(__dirname, 'blog/que-es-un-autogenerador-a-pequena-escala.html'),
         lp10: resolve(__dirname, 'blog/paneles-solares-conjunto-residencial-asamblea.html'),
+        lp11: resolve(__dirname, 'blog/inspeccion-retie-sistema-solar.html'),
         dashboard: resolve(__dirname, 'dashboard-web3.html'),
         zolaris: resolve(__dirname, 'zolaris-token.html'),
       },
