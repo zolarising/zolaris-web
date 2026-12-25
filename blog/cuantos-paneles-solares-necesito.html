@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>¿Cuántos paneles solares necesito para mi casa? | Zolaris</title>
+<meta name="description" content="Calcula cuántos paneles solares necesita tu casa con cuatro datos: tu consumo en kWh, el sol de tu municipio, las pérdidas y la potencia del panel. Con ejemplo." />
+<link rel="canonical" href="https://zolaris.com.co/blog/cuantos-paneles-solares-necesito.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:site_name" content="Zolaris Ingeniería" />
+<meta property="og:title" content="¿Cuántos paneles solares necesito para mi casa? | Zolaris" />
+<meta property="og:description" content="Calcula cuántos paneles solares necesita tu casa con cuatro datos: tu consumo en kWh, el sol de tu municipio, las pérdidas y la potencia del panel. Con ejemplo." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://zolaris.com.co/blog/cuantos-paneles-solares-necesito.html" />
+<meta property="og:image" content="https://zolaris.com.co/assets/fotoh1.jpg" />
+<meta property="og:locale" content="es_CO" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" href="/assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{--azul:#0A1A33;--naranja:#FF7A1A;--blanco:#fff;--gris:#5b6475;--claro:#f4f6fa}
+*{box-sizing:border-box}body{margin:0;font-family:Manrope,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1b2433;line-height:1.65;background:#fff}
+a{color:#B54800}img{max-width:100%;height:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:var(--azul);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header.top img{height:34px;width:auto}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn-n{background:var(--naranja);color:#fff}.btn-n:hover{filter:brightness(1.07)}
+.btn-w{background:#25D366;color:#fff}.btn-o{border:2px solid #fff;color:#fff;background:transparent}
+.hero{background:linear-gradient(rgba(10,26,51,.82),rgba(10,26,51,.92)),var(--bg) center/cover;color:#fff;padding:72px 0 64px}
+.hero h1{font-size:clamp(30px,4.6vw,48px);line-height:1.15;margin:0 0 16px;max-width:820px}
+.hero p{font-size:19px;max-width:720px;color:#dfe6f2;margin:0 0 28px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:#c9d3e4}
+.chips span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 12px}
+main section{padding:48px 0;border-bottom:1px solid #e9edf3}
+h2{color:var(--azul);font-size:clamp(24px,3vw,32px);line-height:1.2;margin:0 0 16px}
+h3{color:var(--azul);margin:0 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--claro);border-radius:14px;padding:20px;border-top:4px solid var(--naranja)}
+.pasos{counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.pasos div{background:#fff;border:1px solid #e3e8f0;border-radius:14px;padding:18px}
+.form-sec{background:var(--azul);color:#fff}.form-sec h2{color:#fff}
+form.lead{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px}
+form.lead label{display:flex;flex-direction:column;font-size:14px;font-weight:600;gap:6px}
+form.lead input,form.lead select{padding:12px;border-radius:10px;border:1px solid #c7d0de;font-size:16px;font-family:inherit}
+form.lead .full{grid-column:1/-1}form.lead .chk{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}
+form.lead .chk input{margin-top:4px;width:18px;height:18px}form.lead .chk a{color:#ffb27a}
+.ok{display:none;background:#123a1f;border-radius:10px;padding:14px;margin-top:14px}
+details{background:var(--claro);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:700;color:var(--azul);cursor:pointer}
+.fuentes{font-size:14px;color:var(--gris)}
+footer{background:var(--azul);color:#c9d3e4;padding:40px 0;font-size:14px}
+footer a{color:#fff;text-decoration:none}footer li a{display:inline-block;padding:6px 0}footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.wa-float{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;border-radius:999px;padding:14px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:20}
+.art{max-width:760px}.art h2{margin-top:32px}
+@media(max-width:640px){form.lead{grid-template-columns:1fr}.hero{padding:48px 0}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://zolaris.com.co/#organization",
+   "name": "Zolaris S.A.S.",
+   "alternateName": "Zolaris Ingeniería",
+   "url": "https://zolaris.com.co/",
+   "logo": "https://zolaris.com.co/assets/logo.png",
+   "taxID": "901847272-0",
+   "sameAs": [
+    "https://www.instagram.com/zolarisingenieria/",
+    "https://www.tiktok.com/@zolarisingenieria"
+   ]
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://zolaris.com.co/blog/cuantos-paneles-solares-necesito.html#articulo",
+   "headline": "¿Cuántos paneles solares necesito para mi casa?",
+   "description": "Calcula cuántos paneles solares necesita tu casa con cuatro datos: tu consumo en kWh, el sol de tu municipio, las pérdidas y la potencia del panel. Con ejemplo.",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "es-CO",
+   "author": {
+    "@id": "https://zolaris.com.co/#organization"
+   },
+   "publisher": {
+    "@id": "https://zolaris.com.co/#organization"
+   },
+   "mainEntityOfPage": "https://zolaris.com.co/blog/cuantos-paneles-solares-necesito.html",
+   "image": "https://zolaris.com.co/assets/fotoh1.jpg",
+   "keywords": "cuántos paneles solares necesito para mi casa"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://zolaris.com.co/blog/cuantos-paneles-solares-necesito.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuántos paneles necesita una casa que consume 300 kWh al mes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En Medellín, entre 3 y 4 paneles de 730 W, según el ejemplo de esta guía: 10 kWh al día ÷ (5,2 horas × 0,76) = 2,53 kWp. El techo, las sombras y el inversor definen el número final."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo calcularlo con el valor de la factura en pesos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es mejor usar los kWh. El valor en pesos cambia con la tarifa y puede incluir otros cobros; los kWh muestran la energía que de verdad consumes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Sirve la misma cuenta para otro municipio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, con las horas de sol pico y las pérdidas de ese lugar. El método es el mismo; cambian los datos."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://zolaris.com.co/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "¿Cuántos paneles solares necesito para mi casa?",
+     "item": "https://zolaris.com.co/blog/cuantos-paneles-solares-necesito.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a href="/"><img src="/assets/logo.png" alt="Zolaris Ingeniería" width="130" height="34" /></a>
+<a class="btn btn-n" href="#cotizar" style="padding:9px 16px;font-size:14px">Auditoría gratis</a>
+</div></header>
+<main><section><div class="wrap art">
+<p style="color:#5b6475;font-size:14px">Blog Zolaris · 2026-12-24</p>
+<h1 style="color:#0A1A33;font-size:clamp(28px,4vw,40px);line-height:1.2">¿Cuántos paneles solares necesito para mi casa?</h1>
+
+<p>El número de paneles no se adivina ni sale del tamaño de la casa. Sale de cuatro datos que puedes revisar: <strong>tu consumo, el sol de tu municipio, las pérdidas del sistema y la potencia del panel</strong>. Aquí está la cuenta completa, con un ejemplo de una casa en Medellín que consume 300 kWh al mes: le corresponden <strong>3 o 4 paneles de 730 W</strong>.</p>
+<h2>Paso 1. Tu consumo: mira los kWh, no los pesos</h2>
+<p>Suma los kWh de tus últimas 12 facturas y divide entre 12. Un solo mes engaña, porque el consumo cambia durante el año. Luego divide entre 30 para saber cuánta energía usas al día.</p>
+<p><em>Ejemplo:</em> 3.600 kWh al año ÷ 12 = 300 kWh al mes. Y 300 ÷ 30 = <strong>10 kWh al día</strong>.</p>
+<h2>Paso 2. El sol de tu municipio: las horas de sol pico</h2>
+<p>Las horas de sol pico son la energía solar que recibe el panel en un día, contada como si fueran horas a 1.000 W/m². No son las horas de luz del día. Cambian de un municipio a otro; una referencia oficial es el Atlas de Radiación Solar de Colombia, del IDEAM y la UPME.</p>
+<p><em>Ejemplo:</em> para Medellín, la herramienta PVGIS de la Comisión Europea da 5,17 kWh/m² al día en plano horizontal, es decir, unas <strong>5,2 horas</strong>.</p>
+<h2>Paso 3. Las pérdidas: ningún sistema entrega el 100&nbsp;%</h2>
+<p>El ángulo del sol, la temperatura, los cables, el inversor y la suciedad reducen la energía que llega a tu casa. En el mismo cálculo de PVGIS para Medellín:</p>
+<ul>
+<li>Ángulo del sol: −2,5 %.</li>
+<li>Temperatura y sol bajo: −8,7 %.</li>
+<li>Sistema (cables, inversor, suciedad): −14 %, un valor típico.</li>
+</ul>
+<p>Las pérdidas se multiplican, no se suman: 0,975 × 0,913 × 0,86 ≈ <strong>0,76</strong>. Es decir, se aprovecha cerca del 76 %.</p>
+<h2>Paso 4. La potencia del panel</h2>
+<p>Está en la ficha técnica, en vatios (W). En este ejemplo usamos un panel de 730 W, o sea 0,73 kWp.</p>
+<h2>La cuenta completa</h2>
+<ol>
+<li>Potencia necesaria = consumo diario ÷ (horas de sol pico × pérdidas) = 10 ÷ (5,2 × 0,76) = <strong>2,53 kWp</strong>.</li>
+<li>Paneles = potencia necesaria ÷ potencia de un panel = 2,53 ÷ 0,73 = <strong>3,5 paneles</strong>.</li>
+</ol>
+<p>Medio panel no existe. El techo, las sombras y el inversor definen si son 3 o 4. Si tu consumo es el doble, la potencia necesaria también es el doble: la cuenta es proporcional.</p>
+<h2>Qué puede cambiar el resultado</h2>
+<ul>
+<li><strong>El techo:</strong> el área disponible, la inclinación, la orientación y el estado de la cubierta.</li>
+<li><strong>Las sombras:</strong> árboles, tanques, edificios vecinos.</li>
+<li><strong>El inversor:</strong> necesita una cantidad de paneles compatible con sus límites eléctricos.</li>
+<li><strong>Tus planes:</strong> si vas a comprar un vehículo eléctrico o un calentador, dilo antes de diseñar.</li>
+<li><strong>La conexión:</strong> el operador de red debe aprobarla (Resolución CREG 174 de 2021). Mira <a href="/blog/que-es-un-autogenerador-a-pequena-escala.html">cómo legalizar tus paneles</a>.</li>
+</ul>
+<h2>Haz la cuenta con tu factura</h2>
+<p>Prueba nuestra <a href="/calculadora.html">calculadora solar</a> para una primera estimación. Usa un margen de seguridad y supuestos más conservadores que este ejemplo, así que puede sugerir más paneles. El número definitivo lo confirma un ingeniero con tus facturas y una visita técnica, en <a href="/paneles-solares-residenciales-medellin.html">Medellín y Antioquia</a> o en <a href="/paneles-solares-pasto-narino.html">Pasto y Nariño</a>.</p>
+
+<h2>Preguntas frecuentes</h2><details><summary>¿Cuántos paneles necesita una casa que consume 300 kWh al mes?</summary><p>En Medellín, entre 3 y 4 paneles de 730 W, según el ejemplo de esta guía: 10 kWh al día ÷ (5,2 horas × 0,76) = 2,53 kWp. El techo, las sombras y el inversor definen el número final.</p></details><details><summary>¿Puedo calcularlo con el valor de la factura en pesos?</summary><p>Es mejor usar los kWh. El valor en pesos cambia con la tarifa y puede incluir otros cobros; los kWh muestran la energía que de verdad consumes.</p></details><details><summary>¿Sirve la misma cuenta para otro municipio?</summary><p>Sí, con las horas de sol pico y las pérdidas de ese lugar. El método es el mismo; cambian los datos.</p></details>
+</div></section>
+<section class="form-sec" id="cotizar"><div class="wrap">
+<h2>Pide tu auditoría solar gratis</h2>
+<p>Déjanos tus datos y el valor de tu factura. Un ingeniero revisa tu caso y te escribe por WhatsApp.</p>
+<form class="lead" id="form-lead" data-endpoint="">
+<label>Nombre<input name="nombre" required autocomplete="name" /></label>
+<label>Celular<input name="celular" type="tel" required pattern="[0-9 +]{10,15}" autocomplete="tel" placeholder="3001234567" /></label>
+<label>Valor mensual de la factura de energía<select name="factura" required><option value="">Elige un rango</option><option>Menos de $300.000</option><option>$300.000 a $600.000</option><option>$600.000 a $1.000.000</option><option>$1.000.000 a $5.000.000</option><option>$5.000.000 a $20.000.000</option><option>Más de $20.000.000</option></select></label>
+<label>Tipo de inmueble<select name="inmueble" required><option selected>Casa</option><option>Apartamento</option><option>Finca</option><option>Conjunto o edificio (PH)</option><option>Comercio</option><option>Empresa o industria</option><option>Entidad pública</option><option>Otro</option></select></label>
+<label class="full">Ciudad o municipio<input name="ciudad" required value="Medellín" /></label>
+<label class="chk full"><input type="checkbox" name="autorizacion" required /> <span>Autorizo a ZOLARIS S.A.S. a tratar mis datos personales para contactarme y enviarme una propuesta, según su <a href="/politica-de-privacidad.html" target="_blank">política de tratamiento de datos</a> (Ley 1581 de 2012).</span></label>
+<div class="full"><button class="btn btn-n" type="submit">Quiero mi auditoría gratis</button>
+<a class="btn btn-w" href="https://wa.me/573227812152?text=Hola%20Zolaris%2C%20quiero%20una%20auditor%C3%ADa%20solar%20gratis." style="margin-left:8px">Escribir por WhatsApp</a></div>
+</form>
+<div class="ok" id="form-ok">¡Gracias! Te estamos llevando a WhatsApp para enviar tus datos a un ingeniero.</div>
+</div></section>
+<script>
+(function(){var f=document.getElementById('form-lead');if(!f)return;
+f.addEventListener('submit',function(e){e.preventDefault();
+if(!f.reportValidity())return;var d=new FormData(f);
+var datos={nombre:d.get('nombre'),celular:d.get('celular'),factura:d.get('factura'),inmueble:d.get('inmueble'),ciudad:d.get('ciudad'),pagina:location.pathname,autorizacion_datos:true,fecha:new Date().toISOString()};
+try{if(window.fbq)fbq('track','Lead',{content_name:datos.pagina});}catch(x){}
+var ep=f.getAttribute('data-endpoint');
+if(ep){try{fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(datos),keepalive:true});}catch(x){}}
+var msg='Hola Zolaris, quiero mi auditoría solar gratis.\nNombre: '+datos.nombre+'\nCelular: '+datos.celular+'\nCiudad: '+datos.ciudad+'\nFactura mensual: '+datos.factura+'\nInmueble: '+datos.inmueble+'\nAutorizo el tratamiento de mis datos.';
+document.getElementById('form-ok').style.display='block';
+window.location.href='https://wa.me/573227812152?text='+encodeURIComponent(msg);});})();
+</script>
+<section><div class="wrap fuentes"><h2 style="font-size:20px">Fuentes</h2><ul><li><a href="https://re.jrc.ec.europa.eu/pvg_tools/es/" rel="noopener" target="_blank">PVGIS 5.3, Comisión Europea (JRC): cálculo para Medellín, base ERA5 2005-2023</a></li><li><a href="https://www.ideam.gov.co/" rel="noopener" target="_blank">IDEAM, atlas y datos de radiación solar</a></li><li><a href="https://gestornormativo.creg.gov.co/gestor/entorno/docs/resolucion_creg_0174_2021.htm" rel="noopener" target="_blank">Resolución CREG 174 de 2021</a></li></ul><p>Información general, no constituye asesoría tributaria ni jurídica. Verifica tu caso con tu contador o asesor.</p></div></section>
+</main><footer><div class="wrap cols">
+<div><img src="/assets/logo.png" alt="Zolaris" width="130" height="34" loading="lazy" /><p>ZOLARIS S.A.S. · NIT 901.847.272-0<br />Energía solar con ingeniería propia en Antioquia y Nariño.</p></div>
+<div><strong>Soluciones</strong><ul style="list-style:none;padding:0;margin:8px 0"><li><a href="/paneles-solares-residenciales-medellin.html">Hogares Medellín</a></li><li><a href="/energia-solar-empresas-antioquia.html">Empresas</a></li><li><a href="/paneles-solares-conjuntos-residenciales.html">Conjuntos</a></li><li><a href="/paneles-solares-pasto-narino.html">Pasto y Nariño</a></li><li><a href="/financiacion-leasing-paneles-solares.html">Financiación</a></li><li><a href="/beneficios-tributarios-ley-1715.html">Ley 1715</a></li><li><a href="/respaldo-con-baterias.html">Baterías</a></li><li><a href="/mantenimiento-paneles-solares.html">Mantenimiento</a></li></ul></div>
+<div><strong>Contacto</strong><p>Medellín: Carrera 35 N.° 19-620, Edificio Tierra Grata Palmas, Int. 1205<br />Pasto, Nariño<br />WhatsApp: <a href="https://wa.me/573227812152">+57 322 781 2152</a><br /><a href="/politica-de-privacidad.html">Política de tratamiento de datos</a></p></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/573227812152?text=Hola%20Zolaris%2C%20quiero%20informaci%C3%B3n%20sobre%20energ%C3%ADa%20solar." rel="noopener">WhatsApp</a>
+<!-- Meta Pixel Zolaris: PageView + Contact al tocar WhatsApp + Lead al enviar el formulario -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1238711627642958');fbq('track','PageView');
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href*="wa.me"]');if(a){fbq('track','Contact');}});
+</script>
+</body></html>
